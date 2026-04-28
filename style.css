@@ -1,0 +1,100 @@
+/* підключення завантаженого шрифту */
+@font-face {
+    font-family: 'Coachella'; 
+    src: url('fonts/COACHELLA/MADE Coachella Regular PERSONAL USE.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    /* застосування шрифту Coachella як основного */
+    font-family: 'Coachella', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5b8c4; 
+}
+
+.rubik-storm-regular {
+  font-family: "Rubik Storm", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* застосування Google Font - Rubik Storm до заголовків та особливих ділянок */
+.main-title, h2 {
+    font-family: 'Rubik Storm', system-ui;
+    font-weight: 400; 
+    font-style: normal; 
+    color: #2da05d;
+    text-align: center;
+}
+
+.main-title {
+    font-size: 50px;
+    margin-top: 40px;
+}
+
+/*список (номер у квадраті) */
+.square-list {
+    list-style: none; /* видалення стандартних маркерів */
+    counter-reset: flower-counter; 
+    padding-left: 20px;
+}
+
+.square-list li {
+    counter-increment: flower-counter;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.square-list li::before {
+    /* оформлення номера у квадраті */
+    content: counter(flower-counter);
+    background-color: #a02d91;
+    color: white;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    font-weight: bold;
+    border-radius: 2px; 
+}
+
+.circle-list {
+    list-style: none;
+    counter-reset: my-counter;
+}
+.circle-list li {
+    counter-increment: my-counter;
+    margin-bottom: 10px;
+}
+
+/* оформлення списку в колі */
+.circle-list li::before {
+    content: counter(flower-counter);
+    background-color: #2d85a0; 
+    color: white;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%; 
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+}
+
+.image-list {
+    list-style-image: url('img/images.jpg'); 
+    padding-left: 40px;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.image-list li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
